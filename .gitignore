@@ -1,0 +1,1 @@
+pycache/ *.pyc *.bak .bak. .DS_Store *.log .venv/ env/ venv/ .ipynb_checkpoints/ .idea/ .vscode/ *.sublime-project *.sublime-workspace .git/

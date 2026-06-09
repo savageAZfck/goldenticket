@@ -1,0 +1,9 @@
+Copyright © 2026 Adam Clark
+
+All rights reserved. This software, and all associated source code, documentation, designs, and digital artifacts, are the exclusive intellectual property of Adam Clark.
+
+No part of this software or its documentation may be used, copied, reproduced, modified, merged, published, distributed, sublicensed, or sold, in any form or by any means, without the express, prior, written permission of Adam Clark.
+
+Unauthorized use or distribution is strictly prohibited and may result in civil and criminal penalties.
+
+For licensing, enterprise pilots, or consulting, contact: savagetism@icloud.com
