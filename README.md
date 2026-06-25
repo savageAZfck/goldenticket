@@ -33,29 +33,9 @@ Example Output
 8Simulation: Preview all changes, rollback on risk, log audit.
 9README: • Rollback, audit, clarity, modular outcome. * User-first, readable, always safe. Board log, audit, plain English.
 10🏅
-.gitignore
-1__pycache__/
-2*.pyc
-3*.bak
-4*.bak.*
-5.DS_Store
-6*.log
-7.venv/
-8env/
-9venv/
-10.ipynb_checkpoints/
-11.idea/
-12.vscode/
-13.git/
-Pushing to GitHub
-In Terminal:
-1cd ~/Desktop/goldenticket
-2git init
-3git add .
-4git commit -m "Initial goldenticket commit"
-5git remote add origin https://github.com/yourusername/goldenticket.git
-6git branch -M main
-7git push -u origin main
+
+
+
  Licensing
 © 2026 Adam Clark. All rights reserved.
 For licensing, pilots, or consulting: savagetism@icloud.com
